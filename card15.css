@@ -1,0 +1,257 @@
+body {
+  margin: 0;
+  background: #f4f6ff;
+  font-family: "Poppins", sans-serif;
+}
+
+.myNav {
+  background-color: #b39977 !important;
+  position: sticky !important;
+  top: 0px !important;
+  z-index: 99;
+}
+
+.myNav a {
+  color: #F4EFE7;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+.myNav a:hover {
+  color: #C9A9A6;
+  transition: 0.3s;
+}
+
+.icons-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #F4EFE7;
+}
+
+.icons-right span:hover {
+  transform: scale(1.2);
+  color: #A8B29E;
+  transition: 0.3s;
+}
+
+.product-container {
+  width: 90%;
+  margin: 60px auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.product-image {
+  width: 380px;
+  height: 480px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 18px rgba(0,0,0,0.15);
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-details {
+  max-width: 450px;
+}
+
+.product-details h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  color: #5A4632;
+  margin-bottom: 10px;
+}
+
+.stars {
+  font-size: 20px;
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4B3A29;
+  margin-bottom: 20px;
+}
+
+.price-tag {
+  display: inline-block;
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 12px 20px;
+  color: green;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.add-cart {
+  padding: 10px 25px;
+  background: #C9A9A6;
+  border: none;
+  color: #5A4632;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.add-cart:hover {
+  background: #E5D1CC;
+}
+
+.buy-now {
+  padding: 10px 25px;
+  background: #5A4632;
+  border: none;
+  color: #F4EFE7;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.buy-now:hover {
+  background: #7B624A;
+}
+
+.color {
+  background: rgb(207, 189, 164);
+}
+
+/* footer */
+.footer {
+  background: #5A4632;
+  color: #F4EFE7;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-top {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-box {
+  width: 22%;
+  min-width: 220px;
+  margin-bottom: 30px;
+}
+
+.footer-box h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 1px;
+}
+
+.footer-box a {
+  display: block;
+  text-decoration: none;
+  color: #F4EFE7;
+  margin: 6px 0;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-box a:hover {
+  color: #C9A9A6;
+  transform: translateX(3px);
+}
+
+.dropdown-color {
+  color: #b39977 !important;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Media query for mobile */
+@media (max-width: 992px) {
+  .navbar-toggler {
+    border: none;
+  }
+
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0,0,0,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+
+  .product-container {
+    flex-direction: column;
+    padding: 16px;
+    align-items: center;
+  }
+
+  .product-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  .product-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .product-details {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    padding-top: 15px;
+  }
+
+  .price-tag {
+    position: static;
+    margin: 0 auto 20px auto;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .add-cart,
+  .buy-now {
+    width: 100%;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .footer-box {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  h2 {
+    font-size: 22px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 20px;
+  }
+}
